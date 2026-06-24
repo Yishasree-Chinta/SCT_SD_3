@@ -25,7 +25,7 @@ A Sudoku Solver developed using **Python** and **Tkinter** with an interactive g
 ## ▶️ How to Run
 
 ```bash
-python sudoku_solver.py
+python task03_sudoku_solver.py
 ```
 
 ## 📌 Future Improvements
